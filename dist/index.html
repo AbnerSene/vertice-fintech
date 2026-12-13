@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Fintech</title>
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="bg-vertice min-h-screen flex items-center justify-center p-4 relative overflow-hidden select-none">
+
+  <!-- Linhas decorativas suaves ao fundo -->
+  <div class="pointer-events-none absolute inset-0 overflow-hidden">
+    <div class="w-[520px] h-[520px] rounded-full border border-white/10 absolute -top-24 -left-48"></div>
+    <div class="w-[680px] h-[680px] rounded-full border border-white/10 absolute -bottom-56 -left-32"></div>
+    <div class="w-[620px] h-[620px] rounded-full border border-white/10 absolute -right-44 top-16"></div>
+  </div>
+
+  <!-- Container principal -->
+  <main class="relative z-10 w-full max-w-[420px] flex flex-col items-center">
+    
+    <!-- Logo + Marca -->
+    <div class="flex flex-col items-center mb-10">
+
+      <h1 class="text-[#14283d] font-bold text-[34px] tracking-[0.04em] leading-none">
+        VÉRTICE
+      </h1>
+      <p class="text-[#14283d] font-semibold text-[10px] tracking-[0.14em] mt-1.5 uppercase">
+        INVESTMENT FINTECH
+      </p>
+    </div>
+
+    <!-- Formulário -->
+    <form class="w-full flex flex-col items-center" onsubmit="event.preventDefault(); alert('Login enviado!');">
+      <div class="w-full max-w-[350px] space-y-6">
+        <!-- Campo Usuário -->
+        <input
+          type="text"
+          name="usuario"
+          placeholder="Digite seu usuário:"
+          aria-label="Digite seu usuário"
+          class="w-full h-[34px] bg-[#dedede] text-[#222222] placeholder-[#2b2b2b] text-[15px] px-1.5 rounded-none border-0 outline-none focus:ring-2 focus:ring-white/50"
+        />
+
+        <!-- Campo Senha -->
+        <input
+          type="password"
+          name="senha"
+          placeholder="Digite sua senha:"
+          aria-label="Digite sua senha"
+          class="w-full h-[34px] bg-[#dedede] text-[#222222] placeholder-[#2b2b2b] text-[15px] px-1.5 rounded-none border-0 outline-none focus:ring-2 focus:ring-white/50"
+        />
+      </div>
+
+      <!-- Botão LOGIN -->
+      <button
+        type="submit"
+        class="mt-8 w-[156px] h-[52px] bg-[#201f4d] hover:bg-[#292861] active:scale-[0.99] text-[#d6d7e6] font-serif text-[21px] tracking-wide rounded-none shadow-md transition cursor-pointer"
+      >
+        LOGIN
+      </button>
+    </form>
+
+  </main>
+</body>
+</html>
